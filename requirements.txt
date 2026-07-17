@@ -1,0 +1,7 @@
+groq
+load_dotenv
+speechrecognition
+pydub
+deepgram-sdk
+PyAudio
+gradio
